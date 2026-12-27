@@ -1,2 +1,2 @@
 # stash-cinema
-a cinema-style view for Stash
+a cinema-style view/plugin for Stash
